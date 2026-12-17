@@ -2,6 +2,9 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
+/**
+ * Web Controller 
+ */
+Route::get("/", function (){
+    dump("Olá");
 });
