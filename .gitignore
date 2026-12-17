@@ -1,35 +1,49 @@
+# Logs
 *.log
+
+# Sistema operacional
 .DS_Store
+Thumbs.db
+
+# Variáveis de ambiente e credenciais
 .env
 .env.backup
 .env.production
-.phpactor.json
-.phpunit.result.cache
+/auth.json
+
+# IDEs, editores e assistentes de IA
 /.codex
 /.cursor/
 /.idea
 /.nova
-/.phpunit.cache
 /.vscode
 /.zed
+.phpactor.json
+_ide_helper.php
 
-/auth.json
+# Cache de testes
+.phpunit.result.cache
+/.phpunit.cache
+
+# Dependências
 /node_modules
+/vendor
 
-# Laravel Wayfinder
+# Laravel Wayfinder — arquivos gerados automaticamente
 /resources/js/actions/
 /resources/js/routes/
 /resources/js/wayfinder/
 
+# Vite — arquivos de compilação e desenvolvimento
 /public/build
 /public/fonts-manifest.dev.json
 /public/hot
+
+# Laravel — armazenamento e chaves
 /public/storage
 /storage/*.key
 /storage/pail
-/vendor
 
-_ide_helper.php
+# Laravel Homestead
 Homestead.json
 Homestead.yaml
-Thumbs.db
