@@ -12,9 +12,9 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/PostgreSQL-18-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <a href="https://github.com/carlos0ff/php-tips/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
-  <a href="https://github.com/carlos0ff/php-tips/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
-  <a href="https://github.com/carlos0ff/php-tips/issues"><img src="https://img.shields.io/github/issues/carlos0ff/php-tips?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
+  <a href="https://github.com/carlos0ff/realizze/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/realizze?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <a href="https://github.com/carlos0ff/realizze/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/realizze?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <a href="https://github.com/carlos0ff/realizze/issues"><img src="https://img.shields.io/github/issues/carlos0ff/realizze?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
 </p>
 
 <p align="center">
@@ -28,4 +28,3 @@
   <a href="#roadmap">Roadmap</a> ·
   <a href="#autor">Autor</a>
 </p>
-
