@@ -1,21 +1,24 @@
-import { defineConfig } from 'vite';
-import laravel from 'laravel-vite-plugin';
-import { bunny } from 'laravel-vite-plugin/fonts';
-import tailwindcss from '@tailwindcss/vite';
+import path from "node:path";
+import { defineConfig } from "vite";
+
+import laravel from "laravel-vite-plugin";
+import vue from "@vitejs/plugin-vue";
+
+import tailwindcss from "@tailwindcss/vite";
+import { wayfinder } from "@laravel/vite-plugin-wayfinder";
+
 
 /**
- * 
+ *
  */
 export default defineConfig({
     plugins: [
         laravel({
-            input: ['resources/css/app.css', 'resources/js/app.ts'],
-            refresh: true,
-            fonts: [
-                bunny('Instrument Sans', {
-                    weights: [400, 500, 600],
-                }),
+            input: [
+                "resources/css/app.css",
+                "resources/js/app.ts"
             ],
+            refresh: true,
         }),
         vue({
             template: {
@@ -25,19 +28,21 @@ export default defineConfig({
                 },
             },
         }),
+        wayfinder({
+            path: "resources/js/wayfinder",
+            formVariants: false,
+        }),
         tailwindcss(),
     ],
     resolve: {
         alias: {
-            '@': '/resources/ts',
+            "@": "/resources/js",
+            "ziggy-js": "/vendor/tightenco/ziggy",
         },
     },
     server: {
-        watch: {
-            ignored: ['**/storage/framework/views/**'],
-        },
         hmr: {
-            host: 'localhost',
+            host: "localhost",
         },
     },
 });
