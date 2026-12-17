@@ -1,10 +1,13 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use Inertia\Inertia;
+
 
 /**
- * Web Controller 
+ * Web Controller
  */
-Route::get("/", function (){
-    dump("Olá");
+Route::prefix('auth')->group(function () {
+    Route::get('/entrar', [DashboardController::class, 'index']);
 });
+
