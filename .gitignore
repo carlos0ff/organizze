@@ -12,8 +12,15 @@
 /.phpunit.cache
 /.vscode
 /.zed
+
 /auth.json
 /node_modules
+
+# Laravel Wayfinder
+/resources/js/actions/
+/resources/js/routes/
+/resources/js/wayfinder/
+
 /public/build
 /public/fonts-manifest.dev.json
 /public/hot
@@ -21,6 +28,7 @@
 /storage/*.key
 /storage/pail
 /vendor
+
 _ide_helper.php
 Homestead.json
 Homestead.yaml
