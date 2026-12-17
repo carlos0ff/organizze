@@ -1,0 +1,86 @@
+
+# Dependencies
+/node_modules/
+/vendor/
+
+# Build artifacts
+/public/build/
+/public/hot
+/public/storage
+/dist/
+/build/
+/coverage/
+
+# Laravel
+/bootstrap/cache/
+/storage/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Lock files
+composer.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lock
+bun.lockb
+
+# PHP and Blade
+**/*.php
+**/*.blade.php
+
+# Laravel Wayfinder generated files
+/resources/js/actions/
+/resources/js/routes/
+/resources/js/wayfinder/
+/resources/actions/
+/resources/routes/
+/resources/wayfinder/
+
+# IDE and editors
+/.idea/
+/.vscode/
+/.fleet/
+
+# Git
+/.git/
+
+# Cache
+.cache/
+.phpunit.cache/
+.phpunit.result.cache
+.eslintcache
+
+# Logs
+*.log
+
+# Database
+*.sqlite
+*.sqlite3
+
+# Minified files
+*.min.js
+*.min.css
+
+# Source maps
+*.map
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Binary files
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ico
+*.pdf
+*.zip
+*.woff
+*.woff2
+*.ttf
