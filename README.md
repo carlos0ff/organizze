@@ -3,7 +3,10 @@
 </p> -->
 
 <p align="center">
-  <img src="./.github/realizze-hero.png" alt="Realizze — Planeje hoje, realize amanhã." width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/realizze-logo.png">
+    <img src="./.github/realizze-logo.png" alt="">
+  </picture>
 </p>
 
 <p align="center">
