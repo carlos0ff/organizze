@@ -16,9 +16,6 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/PostgreSQL-18-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <a href="https://github.com/carlos0ff/realizze/stargazers">
-    <img src="https://img.shields.io/github/stars/carlos0ff/realizze?style=flat-square&logo=github&color=e3b341&cacheSeconds=300" alt="Stars">
-  </a>
 </p>
 
 <p align="center">
