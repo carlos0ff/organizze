@@ -1,4 +1,6 @@
-<h1 align="center">Realizze</h1>
+<p align="center">
+  <img src="./.github/realizze-logo.png" alt="Realizze" width="350" />
+</p>
 
 <p align="center">
   Simplifique sua vida financeira, organize suas contas e conquiste seus objetivos.
