@@ -71,6 +71,28 @@
         ],
         "pre-package-uninstall": [
             "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
+        ],
+        "larastan": [
+            "vendor/bin/phpstan analyse --memory-limit=2G"
+        ],
+        "lint": [
+            "vendor/bin/pint --test"
+        ],
+        "fix": [
+            "vendor/bin/pint"
+        ],
+        "coverage": [
+            "@php artisan test --coverage --min=70"
+        ],
+        "test": [
+            "@php artisan test --parallel"
+        ],
+        "qa": [
+            "@composer validate --strict --no-check-publish",
+            "@audit",
+            "@lint",
+            "@stan",
+            "@test"
         ]
     },
     "extra": {
