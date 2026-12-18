@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/realizze-logo.png">
-    <img src="./.github/realizze-logo.png" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/realizze.png">
+    <img src="./.github/realizze.png" alt="">
   </picture>
 </p>
 
