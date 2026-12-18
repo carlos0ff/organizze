@@ -19,6 +19,18 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/carlos0ff/realizze/stargazers">
+    <img src="https://img.shields.io/github/stars/carlos0ff/realizze?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars">
+  </a>
+  <a href="https://github.com/carlos0ff/realizze/network/members">
+    <img src="https://img.shields.io/github/forks/carlos0ff/realizze?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks">
+  </a>
+  <a href="https://github.com/carlos0ff/realizze/issues">
+    <img src="https://img.shields.io/github/issues/carlos0ff/realizze?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues">
+  </a>
+</p>
+
+<p align="center">
   <a href="#sobre-o-projeto">Sobre</a> ·
   <a href="#funcionalidades-previstas">Funcionalidades</a> ·
   <a href="#instalação-e-execução-local">Instalação</a> ·
