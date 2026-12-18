@@ -1,5 +1,9 @@
-<p align="center">
+<!-- <p align="center">
   <img src="./.github/realizze-logo.png" alt="Realizze" width="350" />
+</p> -->
+
+<p align="center">
+  <img src="./.github/realizze-hero.png" alt="Realizze — Planeje hoje, realize amanhã." width="100%" />
 </p>
 
 <p align="center">
