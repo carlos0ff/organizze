@@ -13,7 +13,7 @@
         },
         "types": [
             "vite/client",
-            "./vendor/tightenco/ziggy/src/js/index.js"
+            "./vendor/tightenco/ziggy/src/js/index.d.ts"
         ],
         "resolveJsonModule": true,
         "allowJs": true,
