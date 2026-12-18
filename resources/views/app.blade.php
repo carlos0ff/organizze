@@ -10,6 +10,9 @@
     @vite(['resources/js/app.js', 'resources/js/app.css'])
 
     {{--  --}}
+    {{-- @route --}}
+
+    {{--  --}}
     @inertiaHead
 
 </head>
