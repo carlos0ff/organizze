@@ -1,13 +1,13 @@
-<!-- <p align="center">
-  <img src="./.github/realizze-logo.png" alt="Realizze" width="350" />
-</p> -->
-
 <p align="center">
+  <img src="./.github/realizze.png" alt="Realizze" width="350" />
+</p>
+
+<!-- <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/realizze.png">
     <img src="./.github/realizze.png" alt="">
   </picture>
-</p>
+</p> -->
 
 <p align="center">
   Simplifique sua vida financeira, organize suas contas e conquiste seus objetivos.
