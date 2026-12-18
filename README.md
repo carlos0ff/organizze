@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./.github/realizze.png" alt="Realizze" width="350" />
+  <img src="./.github/realizze.png" alt="Realizze" width="400" />
 </p>
 
 <!-- <p align="center">
