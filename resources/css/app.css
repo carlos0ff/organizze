@@ -3,15 +3,19 @@
 @import '@fontsource-variable/sora';
 @import '@fontsource-variable/playfair-display';
 
-
 @theme {
-   --font-sans: 'Sora Variable',  ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    /* ==========================================
+       TIPOGRAFIA
+    ========================================== */
+
+    --font-sans: 'Sora Variable', ui-sans-serif, system-ui, sans-serif;
     --font-serif: 'Playfair Display Variable', serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
-    --font-mono: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+    /* ==========================================
+       BRAND — Verde esmeralda
+    ========================================== */
 
-    /**  **/
     --color-brand-50: #ECFDF5;
     --color-brand-100: #D1FAE5;
     --color-brand-200: #A7F3D0;
@@ -24,15 +28,100 @@
     --color-brand-900: #064E3B;
     --color-brand-950: #022C22;
 
-    --color-onyx-50: #f0f0f0;
-    --color-onyx-100: #d0d0d0;
-    --color-onyx-200: #a0a0a0;
-    --color-onyx-300: gray;
-    --color-onyx-400: #606060;
-    --color-onyx-500: #404040;
-    --color-onyx-600: #2a2a2a;
-    --color-onyx-700: #1a1a1a;
-    --color-onyx-800: #0f0f0f;
-    --color-onyx-900: #0a0a0a;
-    --color-onyx-950: #060606;
+    /* ==========================================
+       ONYX — Tons neutros
+    ========================================== */
+
+    --color-onyx-50: #F8FAF8;
+    --color-onyx-100: #F2F4EF;
+    --color-onyx-200: #D5DDD7;
+    --color-onyx-300: #A8B8AE;
+    --color-onyx-400: #78887E;
+    --color-onyx-500: #52635A;
+    --color-onyx-600: #3D5046;
+    --color-onyx-700: #2B4035;
+    --color-onyx-800: #1C3329;
+    --color-onyx-900: #102A22;
+    --color-onyx-950: #081B15;
+
+    /* ==========================================
+       GOLD — Detalhes dourados
+    ========================================== */
+
+    --color-gold-50: #FFFBEB;
+    --color-gold-100: #FEF3C7;
+    --color-gold-200: #FDE68A;
+    --color-gold-300: #F5D487;
+    --color-gold-400: #E9C46A;
+    --color-gold-500: #D4A843;
+    --color-gold-600: #B8892E;
+    --color-gold-700: #946A21;
+    --color-gold-800: #78541E;
+    --color-gold-900: #63451C;
+    --color-gold-950: #39240C;
+
+    /* ==========================================
+       SUPERFÍCIES
+    ========================================== */
+
+    --color-background: #F2F4EF;
+    --color-surface: #FFFFFF;
+    --color-surface-muted: #F8FAF8;
+    --color-border: #D5DDD7;
+    --color-border-input: #78887E;
+
+    /* ==========================================
+       TEXTOS
+    ========================================== */
+
+    --color-heading: #102A22;
+    --color-body: #3D5046;
+    --color-muted: #52635A;
+    --color-placeholder: #52635A;
+    --color-inverse: #FFFFFF;
+
+    /* ==========================================
+       AÇÕES E INTERAÇÕES
+    ========================================== */
+
+    --color-primary: #047857;
+    --color-primary-hover: #065F46;
+    --color-primary-active: #064E3B;
+    --color-primary-focus: #059669;
+    --color-accent: #E9C46A;
+
+    /* ==========================================
+       GRADIENTE DO PAINEL LATERAL
+    ========================================== */
+
+    --color-panel-start: #064E3B;
+    --color-panel-middle: #02382D;
+    --color-panel-end: #011C16;
+
+    /* ==========================================
+       STATUS E FEEDBACK
+    ========================================== */
+
+    --color-success: #047857;
+    --color-success-light: #D1FAE5;
+
+    --color-error: #B91C1C;
+    --color-error-light: #FEE2E2;
+
+    --color-warning: #92400E;
+    --color-warning-light: #FEF3C7;
+
+    --color-info: #1D4ED8;
+    --color-info-light: #DBEAFE;
+
+    /* ==========================================
+       FINANÇAS
+    ========================================== */
+
+    --color-income: #047857;
+    --color-expense: #B91C1C;
+    --color-transfer: #1D4ED8;
+    --color-investment: #7C3AED;
+    --color-pending: #92400E;
+    --color-balance: #102A22;
 }
