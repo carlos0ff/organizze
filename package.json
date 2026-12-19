@@ -39,7 +39,10 @@
         "@laravel/multiplex": "^0.4.1"
     },
     "dependencies": {
+        "@fontsource-variable/playfair-display": "^5.3.1",
+        "@fontsource-variable/sora": "^5.3.1",
         "@inertiajs/vue3": "^3.11.0",
+        "lucide-vue-next": "^1.0.0",
         "vue": "^3.5.47"
     }
 }
