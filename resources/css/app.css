@@ -1,9 +1,38 @@
 @import 'tailwindcss';
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+@import '@fontsource-variable/sora';
+@import '@fontsource-variable/playfair-display';
+
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+   --font-sans: 'Sora Variable',  ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-serif: 'Playfair Display Variable', serif;
+
+    --font-mono: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+    /**  **/
+    --color-brand-50: #ECFDF5;
+    --color-brand-100: #D1FAE5;
+    --color-brand-200: #A7F3D0;
+    --color-brand-300: #6EE7B7;
+    --color-brand-400: #34D399;
+    --color-brand-500: #10B981;
+    --color-brand-600: #059669;
+    --color-brand-700: #047857;
+    --color-brand-800: #065F46;
+    --color-brand-900: #064E3B;
+    --color-brand-950: #022C22;
+
+    --color-onyx-50: #f0f0f0;
+    --color-onyx-100: #d0d0d0;
+    --color-onyx-200: #a0a0a0;
+    --color-onyx-300: gray;
+    --color-onyx-400: #606060;
+    --color-onyx-500: #404040;
+    --color-onyx-600: #2a2a2a;
+    --color-onyx-700: #1a1a1a;
+    --color-onyx-800: #0f0f0f;
+    --color-onyx-900: #0a0a0a;
+    --color-onyx-950: #060606;
 }
