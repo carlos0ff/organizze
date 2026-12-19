@@ -7,7 +7,7 @@
     <title>Document</title>
 
     {{--  --}}
-    @vite(['resources/js/app.js', 'resources/js/app.css'])
+    @vite(['resources/js/app.ts', 'resources/css/app.css'])
 
     {{--  --}}
     {{-- @route --}}
