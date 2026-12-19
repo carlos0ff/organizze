@@ -4,9 +4,9 @@ import { getAllJSDocTags } from 'typescript';
 </script>
 
 <template>
-    <div class="flex min-h-screen bg-[#F2F4EF]">
-        <!-- PAINEL ESQUERDO (só desktop) -->
-        <div class="hidden w-145 shrink-0 bg-emerald-950 lg:block">
+    <div class="flex min-h-screen bg-[#F8FAF5]">
+        <!-- PAINEL ESQUERDO -->
+        <div class="hidden w-145 shrink-0 bg-gradient-to-r from-[#17402C] via-[#1A5935] to-[#2E8144] lg:block">
             <div class="flex h-full flex-col justify-between px-12 py-10">
                 <img src="/images/brand/realizze-logo.png" alt="Realizze" class="h-10 w-auto self-start" />
 
@@ -68,7 +68,9 @@ import { getAllJSDocTags } from 'typescript';
                             <svg viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true" class="size-5 shrink-0">
                                 <path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07z" />
                             </svg>
-                            <span><span class="lg:hidden">Entrar com o </span>Facebook</span>
+                            <span>
+                                <span class="lg:hidden">Entrar com o </span>Facebook
+                            </span>
                         </a>
                     </div>
 
@@ -77,7 +79,7 @@ import { getAllJSDocTags } from 'typescript';
                             <div class="border-border w-full border-t"></div>
                         </div>
                         <div class="relative flex justify-center text-sm leading-6 font-medium">
-                            <span class="bg-background text-body px-6">Ou continue com</span>
+                            <span class="bg-background text-body px-6 uppercase">Ou</span>
                         </div>
                     </div>
                 </div>
@@ -101,7 +103,7 @@ import { getAllJSDocTags } from 'typescript';
                         <label for="password" class="text-onyx-600 block text-xs leading-4 font-medium tracking-widest uppercase">
                             Senha
                         </label>
-                        <div class="border-onyx-200 flex w-full items-center gap-2.5 rounded-sm border bg-white p-4 shadow-xs transition-[border-color,box-shadow] duration-200 focus-within:border-emerald-600  focus-within:ring-emerald-600/15">
+                        <div class="border-[#CCD7CB] flex w-full items-center gap-2.5 rounded-sm border bg-white p-4 shadow-xs transition-[border-color,box-shadow] duration-200 focus-within:border-emerald-600  focus-within:ring-emerald-600/15">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-onyx-400 size-4 shrink-0" aria-hidden="true">
                                 <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
                                 <path d="M7 11V7a5 5 0 0 1 10 0v4" />
@@ -112,7 +114,7 @@ import { getAllJSDocTags } from 'typescript';
 
                     <div class="flex items-center justify-between">
                         <label class="flex cursor-pointer items-center gap-2">
-                            <input type="checkbox" name="remember" class="size-4 cursor-pointer rounded-sm accent-emerald-700" />
+                            <input type="checkbox" name="remember" class="size-4 cursor-pointer rounded-md accent-emerald-700" />
                             <span class="text-onyx-600 text-sm leading-4">Lembrar-me</span>
                         </label>
 
@@ -123,7 +125,7 @@ import { getAllJSDocTags } from 'typescript';
 
                     <button
                         type="submit"
-                        class="mt-2 w-full rounded-sm bg-emerald-700 px-4 py-4 text-[15px] leading-4.5 font-semibold text-white transition-colors hover:bg-emerald-600 focus-visible:ring-4 focus-visible:ring-emerald-600/30 focus-visible:outline-none"
+                        class="mt-2 w-full rounded-sm bg-[#215E37] px-4 py-4 text-[15px] leading-4.5 font-semibold text-white transition-colors hover:bg-emerald-600 focus-visible:ring-4 focus-visible:ring-emerald-600/30 focus-visible:outline-none"
                     >
                         Entrar
                     </button>

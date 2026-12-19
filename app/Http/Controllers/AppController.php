@@ -13,6 +13,6 @@ class AppController extends Controller
      */
     public function index(): Response
     {
-        return Inertia::render("auth/entrar");
+        return Inertia::render("Auth/entrar");
     }
 }
